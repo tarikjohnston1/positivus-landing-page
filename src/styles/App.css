@@ -216,11 +216,49 @@ button {
 .hero-illustration {
   flex: 1;
   max-width: 600px;
+  animation: float 6s ease-in-out infinite;
 }
 
 .hero-illustration img {
   width: 100%;
   height: auto;
+  transition: transform 0.3s ease;
+}
+
+.hero-illustration:hover img {
+  transform: scale(1.05) rotate(2deg);
+}
+
+/* Hero Illustration Animations */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.8;
+  }
+}
+
+@keyframes twinkle {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.5;
+    transform: scale(0.8);
+  }
 }
 
 /* Company Logos */
